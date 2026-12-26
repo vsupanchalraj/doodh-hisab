@@ -12,7 +12,7 @@ h1{color:#0a3a7a}h2{margin-top:28px;font-size:18px}a{color:#0f5bb5}
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p><b>App:</b> Dudh Vala (Android) &nbsp; <b>Last updated:</b> 25 December 2026</p>
+<p><b>App:</b> Dudh Vala (Android) &nbsp; <b>Last updated:</b> 26 December 2026</p>
 
 <h2>What the app does</h2>
 <p>Dudh Vala keeps milk accounts. A milk buyer records daily milk, payments and dues. A milk seller records customers, deliveries and payments, and may invite a customer to see their own record.</p>
@@ -30,7 +30,16 @@ h1{color:#0a3a7a}h2{margin-top:28px;font-size:18px}a{color:#0f5bb5}
 </ul>
 
 <h2>When a seller invites a customer</h2>
-<p>The app puts a copy of that one customer's record online: seller's shop name and mobile, the customer's name, rates, about a year of milk and payment lines and the earlier balance. The copy is <b>encrypted on the seller's phone</b> with a key made from the invite code. Without the code it cannot be read, including by the app's owner. <b>Anyone who is given the code can read that record</b> after signing in, so do not forward it. The seller can stop sharing at any time, which deletes the online copy.</p>
+<p>The app puts a copy of that one customer's record online: seller's shop name and mobile, the customer's name, rates, about a year of milk and payment lines and the earlier balance. The copy is <b>encrypted on the seller's phone</b> with a key made from the invite code. Without the code it cannot be read, including by the app's owner. <b>Whoever enters the code first can read that record</b> after signing in, so do not forward it. That account's id and the time are then noted against the code, and no other account can read the record with it until the seller frees it. An older version of the app does not make this note. The seller can stop sharing at any time, which deletes the online copy.</p>
+
+<h2>Orders</h2>
+<p>A linked customer can send an order to their seller. What was ordered and for when is encrypted with the invite code. Kept unencrypted in Google Firebase: the customer's account id, which shared record the order came from, whether it was accepted, delivered, refused or cancelled, how it was paid and when it was sent. Finished orders are removed after about a month, the next time the seller opens the app.</p>
+
+<h2>If the app stops unexpectedly</h2>
+<p>The app notes its own version, the Android version and the place in the program where it failed. The note stays on the phone and is sent only if you choose to send it.</p>
+
+<h2>Backup files</h2>
+<p>You can save a backup or a spreadsheet file, and the app also saves a backup to your phone's Downloads folder about once a week unless you switch that off. A seller's file holds customer names, mobile numbers and accounts. These files are <b>not encrypted</b>, so keep them private.</p>
 
 <h2>Google permissions</h2>
 <ul>
